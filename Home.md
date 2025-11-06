@@ -15,3 +15,17 @@ Mobilní aplikace pro vedení osobního deníku s podporou fotografií, vytvoře
 ## 🎯 Popis projektu
 
 Aplikace umožňuje uživatelům vést osobní deník s možností přidávat textové záznamy, fotografie a organizovat své vzpomínky. Každý záznam obsahuje nadpis, datum, popisek a libovolný počet fotografií.
+
+## 🚀 Možná rozšíření
+
+- [ ] **AsyncStorage** - persistence dat
+- [ ] **SharedPreferences** - nastavení aplikace
+- [ ] **Dark mode** - tmavý režim
+- [ ] **Vyhledávání** - fulltextové vyhledávání v záznamech
+- [ ] **Kategorie** - organizace záznamů do kategorií
+- [ ] **Sdílení** - sdílení záznamů
+- [ ] **Biometrická autentizace** - ochrana soukromí
+- [ ] **Cloud sync** - synchronizace mezi zařízeními
+- [ ] **Kameru** - pořízení fotografie přímo z aplikace
+- [ ] **Filtry** - filtrování podle data/kategorie
+- [ ] **Editace** - možnost upravit existující záznamy
